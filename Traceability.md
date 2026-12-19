@@ -1,7 +1,6 @@
-Welcome to the tms-requirements wiki!
-# Traceability Matrix — TMS (5.3.9)
+# Traceability Matrix — TMS
 
-> Tài liệu này lưu ma trận truy vết tổng quan `NEED → FEAT → UC → SUPL` của dự án **TMS — Hệ thống Quản lý Đào tạo (ICTU)** (đồng bộ với cấu trúc trang Wiki `/wiki/Traceability` trong mục 5.3.9).
+> Ma trận truy vết tổng quan `NEED → FEAT → UC → SUPL` của dự án **TMS — Hệ thống Quản lý Đào tạo (ICTU)**.
 
 | REQ ID | NEED | FEAT | UC | SUPL | Status | Milestone |
 |--------|------|------|----|------|--------|-----------|
